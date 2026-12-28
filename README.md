@@ -58,8 +58,6 @@ Used on Windows with MSVC.
 
 ## Limits
 
-- Passing `LIBRARY_TYPE MODULE` to `create_library` can silently create a static library instead of a module library.
-- `add_external_library` always passes `-DBUILD_DEMO_FILE=OFF` regardless of what the caller sets.
 - `project_options` accepts only `MSVC`, `GNU`, and `Clang` and applies compiler flags directory-wide.
 - Including `ExternalProject.cmake` requires the `${PROJECT_NAME}` target to exist beforehand.
 

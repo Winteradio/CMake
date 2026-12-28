@@ -89,7 +89,7 @@ function(add_external_library)
 		set(ARG_BUILD_SHARED_LIBS ON)
 	endif()
 
-	if (NOT DEFINED ARG_BUILD_DEDMO_FILE)
+	if (NOT DEFINED ARG_BUILD_DEMO_FILE)
 		set(ARG_BUILD_DEMO_FILE OFF)
 	endif()
 
