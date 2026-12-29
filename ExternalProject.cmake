@@ -105,6 +105,8 @@ function(add_external_library)
 		${ARG_PROJECT_NAME}
 		GIT_REPOSITORY ${ARG_GIT_REPOSITORY}
 		GIT_TAG ${ARG_GIT_TAG}
+		# The projects use only their own submodules, not the nested ones
+		GIT_SUBMODULES_RECURSE OFF
 
 		PREFIX ${CMAKE_BINARY_DIR}/Prefix/${ARG_LIBRARY_NAME}
 
